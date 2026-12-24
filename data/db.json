@@ -1,0 +1,44 @@
+{
+    "post": [
+        {
+            "id": 1,
+            "name": "HTML",
+            "title": "1 delectus aut autem",
+    "content": "test content",
+            "description": "Learn the basics of HTML",
+            "rating": 3,
+            "show": true,
+            "price": 100
+        },
+        {
+            "id": 2,
+            "name": "CSS",
+            "title": "2 delectus aut autem",
+    "content": "test content",
+            "description": "Learn the basics of CSS",
+            "rating": 1,
+            "show": true,
+            "price": 200
+        },
+        {
+            "id": 3,
+            "name": "Javascript",
+            "title": "3 delectus aut autem",
+    "content": "test content",
+            "description": "Learn the basics of Javascript",
+            "rating": 4.8,
+            "show": true,
+            "price": 300
+        },
+        {
+            "id": 4,
+            "name": "Vinoth",
+            "title": "4 delectus aut autem",
+    "content": "test content",
+            "description": "Learn the basics of Vinoth",
+            "rating": 4,
+            "show": true,
+            "price": 350
+        }
+    ]
+}
